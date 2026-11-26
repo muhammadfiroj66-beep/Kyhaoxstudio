@@ -19,6 +19,7 @@ jobs:
           else
             mv project/* .
           fi
+          touch .env .env.example
 
       - name: Set up JDK 21
         uses: actions/setup-java@v4
